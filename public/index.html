@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NFT Marketplace</title>
+    <link rel="stylesheet" href="../dist/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="shortcut icon"
+      href="../images/Storefront.svg"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <img src="../images/logo.svg" alt="" />
+      <div class="links">
+        <a href="#">Marketplace</a>
+        <a href="#">Rankings</a>
+        <a href="#">Connect a wallet </a>
+        <a href="#"
+          ><button>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M10 3.125C7.58375 3.125 5.625 5.08375 5.625 7.5C5.625 9.91625 7.58375 11.875 10 11.875C12.4162 11.875 14.375 9.91625 14.375 7.5C14.375 5.08375 12.4162 3.125 10 3.125ZM4.375 7.5C4.375 4.3934 6.8934 1.875 10 1.875C13.1066 1.875 15.625 4.3934 15.625 7.5C15.625 10.6066 13.1066 13.125 10 13.125C6.8934 13.125 4.375 10.6066 4.375 7.5Z"
+                fill="white"
+              />
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M10.0001 13.1244C8.57374 13.1244 7.17251 13.4999 5.93728 14.2131C4.70205 14.9264 3.67634 15.9522 2.96327 17.1875C2.79071 17.4865 2.40848 17.5889 2.10953 17.4164C1.81058 17.2438 1.70812 16.8616 1.88068 16.5626C2.70345 15.1373 3.88696 13.9536 5.31223 13.1306C6.7375 12.3077 8.3543 11.8744 10.0001 11.8744C11.6459 11.8744 13.2627 12.3077 14.688 13.1306C16.1132 13.9536 17.2968 15.1373 18.1195 16.5626C18.2921 16.8616 18.1896 17.2438 17.8907 17.4164C17.5917 17.5889 17.2095 17.4865 17.0369 17.1875C16.3239 15.9522 15.2982 14.9264 14.0629 14.2131C12.8277 13.4999 11.4265 13.1244 10.0001 13.1244Z"
+                fill="white"
+              />
+            </svg>
+            Sign Up
+          </button></a
+        >
+      </div>
+      <svg
+        class="hamburger"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M3 12C3 11.5858 3.33579 11.25 3.75 11.25H20.25C20.6642 11.25 21 11.5858 21 12C21 12.4142 20.6642 12.75 20.25 12.75H3.75C3.33579 12.75 3 12.4142 3 12Z"
+          fill="white"
+        />
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M3 6C3 5.58579 3.33579 5.25 3.75 5.25H15C15.4142 5.25 15.75 5.58579 15.75 6C15.75 6.41421 15.4142 6.75 15 6.75H3.75C3.33579 6.75 3 6.41421 3 6Z"
+          fill="white"
+        />
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M3 18C3 17.5858 3.33579 17.25 3.75 17.25H15C15.4142 17.25 15.75 17.5858 15.75 18C15.75 18.4142 15.4142 18.75 15 18.75H3.75C3.33579 18.75 3 18.4142 3 18Z"
+          fill="white"
+        />
+      </svg>
+    </nav>
+    <!-- NAVBAR -->
+
+    <!-- HEADER -->
+    <header>
+      <div class="text">
+        <h1>
+          Discover <br />
+          digital art & <br />
+          Collect NFTs
+        </h1>
+        <p>
+          NFT marketplace UI created with Anima for <br />
+          Figma. Collect, buy and sell art from more <br />
+          than 20k NFT artists.
+        </p>
+        <button>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M6.17053 12.4491C6.28055 12.7763 6.10451 13.1307 5.77734 13.2407C4.71792 13.597 4.15489 14.4863 3.85373 15.3907C3.73414 15.7498 3.66189 16.0955 3.61848 16.3814C3.90434 16.338 4.25006 16.2657 4.60917 16.1461C5.51355 15.845 6.4029 15.2819 6.75916 14.2225C6.86918 13.8954 7.2236 13.7193 7.55078 13.8293C7.87795 13.9394 8.05399 14.2938 7.94396 14.621C7.4096 16.21 6.08801 16.9712 5.00411 17.3321C4.45655 17.5144 3.94395 17.6045 3.5698 17.6493C3.38182 17.6719 3.22641 17.6833 3.116 17.6891C3.06074 17.6921 3.01658 17.6936 2.98505 17.6943C2.96928 17.6947 2.95666 17.6949 2.94737 17.6951L2.93596 17.6952L2.93217 17.6952L2.93077 17.6952L2.93019 17.6952C2.92993 17.6952 2.92969 17.6952 2.92969 17.0702C2.30469 17.0702 2.30469 17.0699 2.30469 17.0697L2.30469 17.0691L2.30469 17.0677L2.30471 17.0639L2.30481 17.0525C2.30493 17.0432 2.30514 17.0306 2.30553 17.0148C2.30631 16.9833 2.30782 16.9391 2.31072 16.8839C2.31653 16.7735 2.32797 16.618 2.35052 16.4301C2.3954 16.0559 2.48542 15.5433 2.66776 14.9958C3.0287 13.9119 3.78989 12.5903 5.37891 12.0559C5.70608 11.9459 6.0605 12.1219 6.17053 12.4491ZM2.92969 17.0702H2.30469C2.30469 17.4154 2.58451 17.6952 2.92969 17.6952V17.0702Z"
+              fill="white"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M16.5462 3.454C15.8208 3.34937 14.0351 3.30996 12.2076 5.13747L7.34482 10.0002L10 12.6554L14.8627 7.79265C16.6903 5.96514 16.6508 4.17945 16.5462 3.454ZM16.7275 2.21721C15.7298 2.07276 13.5058 2.07151 11.3237 4.25359L6.019 9.55827C5.90179 9.67548 5.83594 9.83446 5.83594 10.0002C5.83594 10.166 5.90179 10.3249 6.019 10.4422L9.55806 13.9812C9.80214 14.2253 10.1979 14.2253 10.4419 13.9812L15.7466 8.67653C17.9287 6.49445 17.9275 4.27046 17.783 3.27276C17.7465 3.00574 17.6235 2.75797 17.4329 2.56734C17.2422 2.37671 16.9945 2.25376 16.7275 2.21721Z"
+              fill="white"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M14.422 8.49243C14.7672 8.49243 15.047 8.77225 15.047 9.11743V14.1643L15.0469 14.1732C15.0423 14.5015 14.9086 14.8147 14.675 15.0452L12.1527 17.5753C11.9926 17.7352 11.7921 17.8486 11.5725 17.9035C11.353 17.9584 11.1227 17.9527 10.9061 17.8869C10.6896 17.8212 10.495 17.6978 10.343 17.5301C10.1912 17.3625 10.0877 17.1569 10.0435 16.9351C10.0434 16.935 10.0435 16.9353 10.0435 16.9351L9.38731 13.6622C9.31946 13.3237 9.53882 12.9944 9.87727 12.9265C10.2157 12.8587 10.5451 13.078 10.6129 13.4165L11.2694 16.6909L13.797 14.1554V9.11743C13.797 8.77225 14.0768 8.49243 14.422 8.49243Z"
+              fill="white"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M5.82722 4.95307L5.83612 4.953H10.883C11.2282 4.953 11.508 5.23282 11.508 5.578C11.508 5.92318 11.2282 6.203 10.883 6.203H5.84496L5.83991 6.20816L5.83988 6.20813L3.30957 8.73063L3.31054 8.73082L6.58398 9.38707C6.92242 9.45492 7.14178 9.78429 7.07393 10.1227C7.00608 10.4612 6.67671 10.6805 6.33827 10.6127L3.0658 9.95663C3.06562 9.95659 3.06543 9.95655 3.06524 9.95652C2.84349 9.91232 2.63788 9.8088 2.47031 9.65699C2.3026 9.50504 2.17928 9.31042 2.11351 9.09387C2.04775 8.87733 2.042 8.647 2.09689 8.42745C2.15178 8.2079 2.26525 8.00737 2.42518 7.84725L2.42612 7.84631L2.42612 7.84632L4.95522 5.32502C5.18573 5.09139 5.49894 4.95774 5.82722 4.95307Z"
+              fill="white"
+            />
+          </svg>
+          Get Started
+        </button>
+        <div class="m">
+          <div class="n">
+            <h2>240k+</h2>
+            <h3>Total Sale</h3>
+          </div>
+          <div class="n">
+            <h2>100k+</h2>
+            <h3>Auctions</h3>
+          </div>
+          <div class="n">
+            <h2>240k+</h2>
+            <h3>Artists</h3>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/img1.png" alt="" />
+        <h3>Space Walking</h3>
+        <h4><img src="../images/Avatar.svg" alt="" /> Space Walking</h4>
+      </div>
+    </header>
+    <!-- HEADER -->
+
+    <!-- FIRST_SECTION -->
+    <section class="first_section">
+      <div class="text1">
+        <h1>Trending Collection</h1>
+        <p>Checkout our weekly updated trending collection.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <img src="../images/img2.png" alt="" />
+          <div class="c">
+            <img src="../images/img3.png" alt="" />
+            <img src="../images/img4.png" alt="" />
+            <img src="../images/1025.svg" alt="" />
+          </div>
+          <div class="text">
+            <h1>DSGN Animals</h1>
+            <h3><img src="../images/f.svg" alt="" /> MrFox</h3>
+          </div>
+        </div>
+        <div class="card">
+          <img src="../images/img5.png" alt="" />
+          <div class="c">
+            <img src="../images/img7.png" alt="" />
+            <img src="../images/img9.png" alt="" />
+            <img src="../images/1025.svg" alt="" />
+          </div>
+          <div class="text">
+            <h1>Magic Mushrooms</h1>
+            <h3><img src="../images/o.svg" alt="" /> Shroomie</h3>
+          </div>
+        </div>
+        <div class="card">
+          <img src="../images/img6.png" alt="" />
+          <div class="c">
+            <img src="../images/img8.png" alt="" />
+            <img src="../images/img10.png" alt="" />
+            <img src="../images/1025.svg" alt="" />
+          </div>
+          <div class="text">
+            <h1>Disco Machines</h1>
+            <h3><img src="../images/r.svg" alt="" /> BeKind2Robots</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FIRST_SECTION -->
+
+    <!-- SECOND_SECTION -->
+    <section class="second_section">
+      <div class="text">
+        <div class="t">
+          <h1>Top creators</h1>
+          <p>Checkout Top Rated Creators on the NFT Marketplace</p>
+        </div>
+        <button><img src="../images/p.svg" alt="" /> View Rankings</button>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <button>1</button>
+          <img class="i" src="../imagess/img1.png" alt="" />
+          <h1>Keepitreal</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>2</button>
+          <img class="i" src="../imagess/img2.png" alt="" />
+          <h1>DigiLab</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>3</button>
+          <img class="i" src="../imagess/img3.png" alt="" />
+          <h1>GravityOne</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>4</button>
+          <img class="i" src="../imagess/img4.png" alt="" />
+          <h1>Juanie</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>5</button>
+          <img class="i" src="../imagess/img5.png" alt="" />
+          <h1>BlueWhale</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>6</button>
+          <img class="i" src="../imagess/img6.png" alt="" />
+          <h1>mr fox</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>7</button>
+          <img class="i" src="../imagess/img7.png" alt="" />
+          <h1>Shroomie</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>8</button>
+          <img class="i" src="../imagess/img8.png" alt="" />
+          <h1>Shroomie</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>9</button>
+          <img class="i" src="../imagess/img9.png" alt="" />
+          <h1>RustyRobot</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>10</button>
+          <img class="i" src="../imagess/img10.png" alt="" />
+          <h1>animakid</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>11</button>
+          <img class="i" src="../imagess/img11.png" alt="" />
+          <h1>Dotgu</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+        <div class="card">
+          <button>12</button>
+          <img class="i" src="../imagess/img12.png" alt="" />
+          <h1>Ghiblier</h1>
+          <p>Total Sales: <span>34.53 ETH</span></p>
+        </div>
+      </div>
+    </section>
+    <!-- SECOND_SECTION -->
+
+    <!-- THIRD_SECTION -->
+    <section class="third_section">
+      <h1>Browse Categories</h1>
+      <div class="cards">
+        <div class="card">
+          <img src="../imagess/imgg1.png" alt="" />
+          <h2>Art</h2>
+        </div>
+        <div class="card">
+          <img src="../imagess/imgg2.png" alt="" />
+          <h2>Collectibles</h2>
+        </div>
+        <div class="card">
+          <img src="../imagess/imgg3.png" alt="" />
+          <h2>Music</h2>
+        </div>
+        <div class="card">
+          <img src="../imagess/imgg4.png" alt="" />
+          <h2>Photography</h2>
+        </div>
+        <div class="card">
+          <img src="../imagess/imgg5.png" alt="" />
+          <h2>Video</h2>
+        </div>
+        <div class="card">
+          <img src="../imagess/imgg6.png" alt="" />
+          <h2>Utility</h2>
+        </div>
+        <div class="card">
+          <img src="../imagess/imgg7.png" alt="" />
+          <h2>Sport</h2>
+        </div>
+        <div class="card">
+          <img src="../imagess/imgg8.png" alt="" />
+          <h2>Virtual Worlds</h2>
+        </div>
+      </div>
+    </section>
+    <!-- THIRD_SECTION -->
+
+    <!-- FOURTH_SECTION -->
+    <section class="fourth_section">
+      <div class="text">
+        <div class="t">
+          <h1>Top creators</h1>
+          <p>Checkout Top Rated Creators on the NFT Marketplace</p>
+        </div>
+        <button><img src="../images/Eye.svg" alt="" /> See All</button>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <img src="../imagess/i1.png" alt="" />
+          <h1>Distant Galaxy</h1>
+          <h2><img src="../imagess/Avatar.svg" alt="" /> MoonDancer</h2>
+          <div class="m">
+            <div class="n">
+              <h3>Price</h3>
+              <h2>1.63 ETH</h2>
+            </div>
+            <div class="n">
+              <h3>Highest Bid</h3>
+              <h2>0.33 wETH</h2>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="../imagess/i2.png" alt="" />
+          <h1>Life On Edena</h1>
+          <h2><img src="../imagess/Avatar (1).svg" alt="" /> NebulaKid</h2>
+          <div class="m">
+            <div class="n">
+              <h3>Price</h3>
+              <h2>1.63 ETH</h2>
+            </div>
+            <div class="n">
+              <h3>Highest Bid</h3>
+              <h2>0.33 wETH</h2>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="../imagess/i3.png" alt="" />
+          <h1>AstroFiction</h1>
+          <h2><img src="../imagess/Avatar (2).svg" alt="" /> Spaceone</h2>
+          <div class="m">
+            <div class="n">
+              <h3>Price</h3>
+              <h2>1.63 ETH</h2>
+            </div>
+            <div class="n">
+              <h3>Highest Bid</h3>
+              <h2>0.33 wETH</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FOURTH_SECTION -->
+
+    <!-- FIFTH_SECTION -->
+    <section class="fifth_section">
+      <div class="box">
+        <div class="text">
+          <button><img src="../images/o.svg" alt="" /> Shroomie</button>
+          <h1>Magic Mashrooms</h1>
+          <button class="btn">
+            <img src="../images/Eye.svg" alt="" /> See NFT
+          </button>
+        </div>
+        <div class="time">
+          <h3>Auction ends in:</h3>
+          <h1>59 : 59 : 59</h1>
+          <h4>Hours Minutes Seconds</h4>
+        </div>
+      </div>
+    </section>
+    <!-- FIFTH_SECTION -->
+
+    <!-- SIXTH_SECTION -->
+    <section class="sixth_section">
+      <div class="text">
+        <h1>How it works</h1>
+        <h2>Find out how to get started</h2>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <img src="../imagess/Icon.png" alt="" />
+          <h3>Setup Your wallet</h3>
+          <br />
+          <p>
+            Set up your wallet of choice. <br />
+            Connect it to the Animarket by <br />
+            clicking the wallet icon in the top <br />
+            right corner.
+          </p>
+        </div>
+        <div class="card">
+          <img src="../imagess/Icon (1).png" alt="" />
+          <h3>Create Collection</h3>
+          <br />
+          <p>
+            Upload your work and setup your <br />
+            collection. Add a description, <br />
+            social links and floor price.
+          </p>
+        </div>
+        <div class="card">
+          <img src="../imagess/Icon (2).png" alt="" />
+          <h3>Start Earning</h3>
+          <br />
+          <p>
+            Choose between auctions and <br />
+            fixed-price listings. Start earning <br />
+            by selling your NFTs or trading <br />
+            others.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- SIXTH_SECTION -->
+
+    <!-- SEVENTH_SECTION -->
+    <section class="seventh_section">
+      <div class="card1">
+        <img src="/imagess/Photo.png" alt="" />
+        <div class="text">
+          <h1>
+            Join our weekly <br />
+            digest
+          </h1>
+          <p>
+            Get exclusive promotions & updates <br />
+            straight to your inbox.
+          </p>
+          <div class="btn">
+            <input type="email" placeholder="Enter your email here " />
+            <button>
+              <img src="/imagess/EnvelopeSimple.svg" alt="" /> Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SEVENTH_SECTION -->
+
+    <!-- FOOTYER -->
+    <footer>
+      <div class="card">
+        <div class="text">
+          <img src="/images/logo.svg" alt="" />
+          <h3>
+            NFT marketplace UI created <br />
+            with Anima for Figma.
+          </h3>
+          <h3>Join our community</h3>
+          <div class="icons">
+            <a href="#"> <img src="/imagess/DiscordLogo.svg" alt="" /> </a>
+            <a href="#"><img src="/imagess/YoutubeLogo.svg" alt="" /></a>
+            <a href="#"><img src="/imagess/TwitterLogo.svg" alt="" /></a>
+            <a href="#"><img src="/imagess/InstagramLogo.svg" alt="" /></a>
+          </div>
+        </div>
+        <div class="text">
+          <h2>Explore</h2>
+          <h3>Marketplace</h3>
+          <h3>Rankings</h3>
+          <h3>Connect a wallet</h3>
+        </div>
+        <div class="text">
+          <h2>Join our weekly digest</h2>
+          <h3>
+            Get exclusive promotions & updates <br />
+            straight to your inbox.
+          </h3>
+          <div class="btn">
+            <input type="email" placeholder="Enter your email here " />
+            <button>
+              <img src="/imagess/EnvelopeSimple.svg" alt="" /> Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="btxt">
+        <hr />
+        <h2>Ⓒ NFT Market. Use this template freely.</h2>
+      </div>
+    </footer>
+    <!-- FOOTYER -->
+
+    <!-- <script src="/app.js"></script> -->
+  </body>
+</html>

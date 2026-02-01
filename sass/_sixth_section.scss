@@ -1,0 +1,46 @@
+.sixth_section {
+  .text {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+    margin-top: 80px;
+    padding: 0 6rem;
+    h1 {
+      font-weight: 600;
+      font-size: 38px;
+    }
+    h3 {
+      font-weight: 400;
+      font-size: 22px;
+    }
+  }
+
+  .cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6rem;
+    margin-top: 50px;
+    .card {
+      width: 330px;
+      height: 400px;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: #3B3B3B;
+      h3 {
+        font-weight: 600;
+        font-size: 22px;
+        text-align: center;
+      }
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        text-align: center;
+      }
+    }
+  }
+}
